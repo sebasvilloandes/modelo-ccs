@@ -11,9 +11,7 @@ Absorción en Sectores Difíciles de Abatir* (Sebastián Villota, Universidad de
 advisors A. González Mancera and R. Sierra Ramírez). Full text in the Uniandes repository:
 <https://hdl.handle.net/1992/79873>.
 
-> Results are pre-feasibility estimates (AACE Class 5), never investment-grade. The model has
-> moved on from the thesis notebook: every numerical change and its reason is listed in
-> [`docs/errata.md`](docs/errata.md). The frozen notebook is kept only as a refactoring safety net.
+> Results are pre-feasibility estimates (AACE Class 5), never investment-grade.
 
 ## Layout
 
